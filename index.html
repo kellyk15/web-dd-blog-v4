@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link href="styles/style.css" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png?v=4">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body class="index">
+    <!-- <div class="mobile-notice">
+        🚧 This website is still in progress — for the best experience, view it on a laptop.
+    </div> -->
+
+    <div class="loader">
+        <div>
+            <!-- <h1>kelly®</h1> -->
+            <span>k</span>
+            <span>e</span>
+            <span>l</span>
+            <span>l</span>
+            <span>y</span>
+            <span>®</span>
+        </div>
+    </div>
+
+    <div class="stars-container" id="stars"></div>
+
+    <header>
+        <!-- Logo + hamburger knop (altijd zichtbaar op mobile, logo verborgen op desktop) -->
+        <div class="header-top">
+            <a href="index.html">
+                <img class="logo" src="images/logo.png" alt="logo">
+            </a>
+            <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile nav: slide-up menu -->
+        <nav class="mobile-nav" aria-hidden="true">
+            <ul>
+                <li class="liAppear"><a href="pages/index-wo-loader.html">Home</a></li>
+                <li class="liAppear"><a href="pages/projecten.html">Works</a></li>
+                <li class="liAppear"><a href="pages/more.html">More</a></li>
+                <li class="liAppear">
+                    <a href="mailto:kellyh.kha@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                    </a>
+                </li>
+                 <li>
+                    <label for="colorscheme-btn">
+                        <input type="checkbox" name="colorscheme-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                        </svg>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Desktop nav: bubbel nav -->
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="pages/index-wo-loader.html"><img src="images/nav-home.svg" alt="Home"></a></li>
+                <li><a href="pages/projecten.html"><img src="images/nav-works.svg" alt="Works"></a></li>
+                <li><a href="pages/more.html"><img src="images/nav-more.svg" alt="More"></a></li>
+                <li><a href="mailto:kellyh.kha@gmail.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/nav-mail.png" alt="Mail">
+                </a></li>
+                <!-- <li>   
+                    <a href="http://www.linkedin.com/in/kelly-kha" target="_blank" rel="noopener noreferrer">
+                        <img src="images/nav-linkedin.png" alt="LinkedIn icon">
+                    </a>
+                </li> -->
+
+                <li>
+                    <label for="colorscheme-btn">
+                        <input type="checkbox" name="colorscheme-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                        </svg>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="index-main">
+        <input type="checkbox" id="character-toggle" class="character-checkbox">
+        
+        <label for="character-toggle" class="character-container">
+            <img src="images/kel-animalcrossing.png" alt="Character" class="character-image">
+            <img src="images/kel-animalcrossing-head.png" alt="Character head" class="character-image">
+        </label>
+
+        <div class="menu-container">
+            <button class="menu-item" popovertarget="popover-about"><img src="images/menu-item-img-1.png" alt=""></button>
+            <button class="menu-item" popovertarget="popover-2"><img src="images/menu-item-img-2.png" alt=""></button>
+            <button class="menu-item" popovertarget="popover-3"><img src="images/menu-item-img-3.png" alt=""></button>
+            <button class="menu-item" popovertarget="popover-4"><img src="images/menu-item-img-4.png" alt=""></button>
+            <button class="menu-item" popovertarget="popover-5"><img src="images/menu-item-img-5.png" alt=""></button>
+        </div>
+    </main>
+
+<div id="popover-about" popover>
+    <div class="popover-about-container">
+        <section class="about-me-container">
+            <div class="about-me-info">
+                <div class="title">
+                    <h2>Over mij —</h2>
+                    <button popovertarget="popover-about" popovertargetaction="hide" class="popover-close">✕</button>
+                </div>
+                <img src="images/kelly-2.JPG" alt="Kelly">
+                <div class="about-me-info-text">
+                    <p>
+                        Hoi! Mijn naam is Kelly en ik ben momenteel een <strong>3e jaars Communication and Multimedia Design student</strong> aan de Hogeschool van Amsterdam (HvA). En op dit moment ben ik bezig met mijn minor <strong>Web design & development</strong> aan de HvA.
+                    </p>
+                    <p>
+                        Ik heb al veel geleerd en aan tal van projecten gewerkt, van het ontwerpen van prototypes in <strong>Figma tot het programmeren van websites</strong>. Op dit moment heb ik een sterke interesse in <strong>UX design en front-end development</strong>.
+                    </p>
+                    <p>
+                        Ik ben een makkelijk persoon die zowel zelfstandig als in teamverband kan werken. <strong>Ik sta altijd open voor nieuwe kansen om mezelf te verbeteren en nieuwe vaardigheden op te doen!</strong>
+                    </p>
+                    <p>
+                        Tijdens deze minor wil ik mijn <strong>vaardigheden in webdesign en front-end development</strong> verder ontwikkelen. Ik ben enthousiast om te leren en mezelf uit te dagen om nieuwe dingen te proberen.
+                    </p>
+                </div>
+                <button class="button-v1"><a href="https://www.linkedin.com/in/kelly-kha/" target="_blank">Verbind met mij!</a></button>
+            </div>
+        </section>
+    </div>
+</div>
+
+<div id="popover-2" popover>
+    <div class="popover-about-container">
+        <section class="skills-and-education">
+            <div class="title">
+                <h2>Leerdoel 1 —</h2>
+                <button popovertarget="popover-2" popovertargetaction="hide" class="popover-close">✕</button>
+            </div>
+            <div class="skills-and-education-info">
+                <div class="education-block">
+                    <h3>Mijn mening uiten in groepsopdrachten</h3>
+                    <p>
+                        Ik wil actiever mijn mening en ideeën uiten tijdens groepsopdrachten. Ik merk dat ik vaak meega met de groep, terwijl ik eigenlijk een ander idee heb. Daardoor draag ik minder bij dan ik zou kunnen.
+                    </p>
+                    <p>
+                        Om hieraan te werken ga ik in elke groepsmeeting minimaal één eigen standpunt of idee uitspreken, ook als ik twijfel of het goed is. Daarna reflecteer ik kort in mijn blog op hoe dat ging.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+<div id="popover-3" popover>
+    <div class="popover-about-container">
+        <section class="skills-and-education">
+            <div class="title">
+                <h2>Leerdoel 2 —</h2>
+                <button popovertarget="popover-3" popovertargetaction="hide" class="popover-close">✕</button>
+            </div>
+            <div class="skills-and-education-info">
+                <div class="experience-block">
+                    <h3>Een nieuwe techniek uitproberen</h3>
+                    <p>
+                        Ik wil voor de meesterproef een techniek of tool uitproberen die ik nog nooit heb gebruikt. Ik merk dat ik blijf hangen in wat ik al ken, terwijl de minor juist het perfecte moment is om te experimenteren zonder dat het meteen perfect hoeft te zijn.
+                    </p>
+                    <p>
+                        Ik ga documenteren wat ik heb geprobeerd, wat werkte en wat niet. Misschien <code>calc()</code>, JavaScript of uniekere animaties.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+<div id="popover-4" popover>
+    <div class="popover-about-container">
+        <section class="skills-and-education">
+            <div class="title">
+                <h2>Leerdoel 3 —</h2>
+                <button popovertarget="popover-4" popovertargetaction="hide" class="popover-close">✕</button>
+            </div>
+            <div class="skills-and-education-info">
+                <div class="education-block">
+                    <h3>Creatiever zijn in mijn ontwerp en code</h3>
+                    <p>
+                        Ik wil bewust creatievere en onverwachtere keuzes maken in mijn werk. Ik merk dat ik snel grijp naar veilige, voorspelbare oplossingen.
+                    </p>
+                    <p>
+                        Bij de meesterproef ga ik daarom één bewuste ontwerpkeuze maken die ik normaal zou vermijden — zoals een onverwachte kleur, een experimentele layout of een animatie.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+<div id="popover-5" popover>
+    <div class="popover-about-container">
+        <section class="skills-and-education">
+            <div class="title">
+                <h2>Mijn blog —</h2>
+                <button popovertarget="popover-5" popovertargetaction="hide" class="popover-close">✕</button>
+            </div>
+            <div class="skills-and-education-info">
+                <div class="education-block">
+                    <h3>Versie 1</h3>
+                    <img src="images/blog-v1.png" alt="Blog versie 1">
+                </div>
+                <div class="education-block">
+                    <h3>Versie 2</h3>
+                    <img src="images/blog-v2.png" alt="Blog versie 2">
+                </div>
+                <div class="education-block">
+                    <h3>Versie 3</h3>
+                    <img src="images/blog-v3.png" alt="Screenshot blog versie 3">
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+    <script src="scripts/script.js"></script>
+    <!-- <script>
+        const menuBtn = document.querySelector('.menu-btn');
+        const mobileNav = document.querySelector('.mobile-nav');
+        const logo = document.querySelector('.logo');
+
+        menuBtn.addEventListener('click', () => {
+            const isOpen = mobileNav.classList.toggle('toonmenu');
+            menuBtn.classList.toggle('is-open', isOpen);
+            logo.classList.toggle('is-visible', isOpen);
+            menuBtn.setAttribute('aria-expanded', isOpen);
+            mobileNav.setAttribute('aria-hidden', !isOpen);
+        });
+    </script> -->
+</body>
+</html>

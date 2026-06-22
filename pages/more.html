@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link href="../styles/style.css" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32x32.png?v=4">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body class="index more-body">
+
+    <header>
+        <div class="header-top">
+            <a href="../index.html">
+                <img class="logo" src="../images/logo.png" alt="logo">
+            </a>
+            <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+
+        <nav class="mobile-nav" aria-hidden="true">
+            <ul>
+                <li class="liAppear"><a href="../pages/index-wo-loader.html">Home</a></li>
+                <li class="liAppear"><a href="../pages/projecten.html">Works</a></li>
+                <li class="liAppear"><a href="../pages/more.html">More</a></li>
+                <li class="liAppear">
+                    <a href="mailto:kellyh.kha@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <label for="colorscheme-btn">
+                        <input type="checkbox" id="colorscheme-btn" name="colorscheme-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                        </svg>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="../pages/index-wo-loader.html"><img src="../images/nav-home.svg" alt="Home"></a></li>
+                <li><a href="../pages/projecten.html"><img src="../images/nav-works.svg" alt="Works"></a></li>
+                <li><a href="../pages/more.html"><img src="../images/nav-more.svg" alt="More"></a></li>
+                <li>
+                    <a href="mailto:kellyh.kha@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <img src="../images/nav-mail.png" alt="Mail">
+                    </a>
+                </li>
+                <li>
+                    <label for="colorscheme-btn">
+                        <input type="checkbox" id="colorscheme-btn" name="colorscheme-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                        </svg>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="index-main more-main">
+        <div class="more-container" id="more-grid">
+            <!-- wordt gevuld via JS -->
+        </div>
+    </main>
+
+    <div id="popover-overlay"></div>
+
+    <div id="popover">
+        <div class="texturelayer"></div>
+        <button class="popover-close" id="popover-close" aria-label="Sluiten">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <h2 id="popover-titel"></h2>
+        <p id="popover-beschrijving"></p>
+        <div id="popover-img-container">
+            <img id="popover-img" src="" alt="">
+            <img id="popover-img-2" src="" alt="">
+        </div>
+        <a id="popover-link" href="#" target="_blank" class="popover-btn">View project →</a>
+    </div>
+
+    <script src="../scripts/script.js"></script>
+
+    <script>
+        // ─── DATA ───
+        const moreItems = [
+    {
+        titel: "Kilian Valkhof — Browsers & Polypane",
+        spreker: "Kilian Valkhof",
+        beschrijving: "04 februari 2026\n\nGebruik zo min mogelijk JavaScript — kies altijd de minst krachtige taal die het werk doet. Kilian heeft de browser Polypane gemaakt, waarmee je een website tegelijk op meerdere schermformaten kunt bekijken en testen.\n\nRule of Least Power: kies de technologie met de minste kracht die geschikt is voor het doel. Zoek eerst of HTML of CSS het al oplossen voordat je naar JavaScript grijpt.\n\nCustom toggle zonder JavaScript: een toggle hoeft geen JavaScript te zijn. Met een checkbox, wat CSS en :checked kun je een volledig functionele switch bouwen — inclusief focusring via :focus-visible.\n\nHandige CSS-tips: html { scroll-behavior: smooth; } voor vloeiend scrollen, en :focus-visible toont de focusring alleen bij toetsenbordnavigatie.",
+        thumb: "../images/more-item-1.png",
+        img: "../images/wn-talk-01.png",
+        img2: null,
+        link: null
+    },
+    {
+        titel: "Peter Paul Koch — Hoe browsers werken",
+        spreker: "Peter Paul Koch",
+        beschrijving: "19 februari 2026\n\nHet internet en een browser zijn niet hetzelfde — de browser haalt data op via het internet, maar het internet werkt ook zonder browser.\n\nOnderdelen van een browser: HTML, CSS, DOM, AOM, Interface en JavaScript engine. De rendering engine is het centrale deel. De meest gebruikte is Blink (Chromium), gebruikt door Chrome, Edge, Arc, Opera en Vivaldi. Firefox gebruikt Gecko.\n\nBrowsergeschiedenis: 1990 WorldWideWeb (Tim Berners-Lee) → 1993 Mosaic (introduceerde <img>) → 1994 Netscape → 1995 Internet Explorer & Opera → 2003 Safari → 2008 Chrome → 2024 Ladybird.\n\nBackward compatibility: alles wat een browser ooit heeft ondersteund, moet hij voor altijd blijven ondersteunen — anders breken oude websites.",
+        thumb: "../images/more-item-2.png",
+        img: null,
+        img2: null,
+        link: null
+    },
+    {
+        titel: "Nils Binder — CSS, design & development",
+        spreker: "Nils Binder",
+        beschrijving: "04 maart 2026\n\nFigma maakte ons sneller, maar niet creatiever. Met AI dreigt web development de 'boring triangle' te worden. De grens tussen design en development vervaagt steeds meer — Figma's auto-layout is een goed voorbeeld.\n\nCSS-inzichten: kijk niet naar losse pixels, maar naar de verhouding (ratio) tussen elementen. Naast :first-child bestaat er ook een ::first-line selector.\n\nAnimatietechnieken: animation: stop-motion 3s steps(31, end) infinite speelt 31 foto's na elkaar af op dezelfde plek. animation: stop-motion 30s linear infinite beweegt van rechts naar links door het beeld.",
+        thumb: "../images/more-item-3.png",
+        img: null,
+        img2: null,
+        link: null
+    },
+    {
+        titel: "Robbert Broersma — Toegankelijke formulieren",
+        spreker: "Robbert Broersma",
+        beschrijving: "12 maart 2026\n\nEen goed formulier vraagt alleen wat nodig is, begeleidt de gebruiker stap voor stap, en werkt voor iedereen — ook met screenreader, toetsenbord of vertaalsoftware.\n\nInhoud & flow: alleen vragen wat echt nodig is, verplichte velden in tekst aanduiden (geen sterretje), voortgang tonen ('stap 2 van 4'), samenvatting tonen voor verzenden, duidelijke bevestiging na verzenden, buttons links uitlijnen.\n\nToegankelijkheid: elk veld heeft een zichtbaar label erboven gekoppeld via label for, foutmeldingen uitleggen wat er fout is en hoe het opgelost kan worden, minimaal 44x44px klikdoel, volledig bedienbaar met alleen het toetsenbord. Gebruik bdi translate='no' om gebruikersinvoer niet te laten vertalen.",
+        thumb: "../images/more-item-4.png",
+        img: "../images/wn-talk-023.png",
+        img2: null,
+        link: null
+    },
+    {
+        titel: "Rosa — Hackers Everywhere",
+        spreker: "Rosa",
+        beschrijving: "02 april 2026\n\nDe cloud lijkt vriendelijk in hoe het wordt afgebeeld, maar het zijn grote gebouwen waar je niet weet wat er binnen gebeurt. Rosa haalt oude apparaten uit elkaar en bouwt er nieuwe dingen mee.\n\nPlanned obsolescence: fabrikanten werken reparatie actief tegen. De enige 'oplossing' lijkt nieuw kopen, wat leidt tot grotere afhankelijkheid van big tech.\n\nZelf hosten: server = computer + router. Je kunt meer zelf hosten dan je denkt — Git (Gitea, Forgejo), Messaging (Zulip), je eigen websites, zelfs een radioshow (Icecast2). Yuno Host is goed voor beginners.\n\nStatic site generators: minder serverbelasting, leesbare code, als alles faalt heb je nog altijd de Markdown. 11ty heeft een grote community.",
+        thumb: "../images/more-item-5.png",
+        img: "../images/wn-talk-02.jpeg",
+        img2: null,
+        link: null
+    },
+    {
+        titel: "Johan Huijkman — Toegankelijkheid & WCAG",
+        spreker: "Johan Huijkman",
+        beschrijving: "09 april 2026\n\nRichtlijnen volgen betekent niet automatisch dat iets toegankelijk is. Iemand met een screenreader kon via 9292 niet thuis komen — terwijl de site de regels volgde.\n\nPOUR: Perceivable (waarneembaar), Operable (bedienbaar), Understandable (begrijpelijk), Robust (robuust).\n\nDrie echte gebruikers — Martijn (22, slechtziend): heeft schaalbaarheid, contrast en focusranden nodig. Haakt af zodra elementen verspringen bij inzoomen. Naduah (26, mobiliteitsproblemen): felle kleuren geven migraines, veel klikken kost energie. Guido (29, autistisch spectrum): visuele en audio-prikkels komen extra hard binnen, heeft voorspelbaarheid en alles in 3 klikken nodig.",
+        thumb: "../images/more-item-6.png",
+        img: "../images/wn-talk-04.jpeg",
+        img2: null,
+        link: null
+    },
+    {
+        titel: "Hans de Zwart — Privacy & AVG",
+        spreker: "Hans de Zwart",
+        beschrijving: "21 mei 2026\n\nPrivacy is meer dan 'iets te verbergen hebben' — het is een democratische noodzaak.\n\nDrie definities: individueel recht (met rust gelaten worden), sociaal recht (in elke context anders kunnen zijn), democratische noodzaak (autonoom je mening kunnen vormen). Helen Nissenbaum: privacy als contextuele integriteit.\n\nAVG in de praktijk: je hebt een geldige reden nodig om persoonsgegevens te verwerken — toestemming, overeenkomst, vitaal belang, algemeen belang of gerechtvaardigd belang. Doelbinding: data mag alleen worden gebruikt voor het doel waarvoor het is verzameld.\n\nPrivacy by design: hoe kun je de gewenste functionaliteit bieden met zo veel mogelijk privacy als garantie?",
+        thumb: "../images/more-item-7.png",
+        img: null,
+        img2: null,
+        link: null
+    },
+    {
+        titel: "Q42 — Flora design system & AI",
+        spreker: "Q42",
+        beschrijving: "28 mei 2026\n\nEen design system is geen eindproduct maar een levend systeem. Succes hangt af van governance, draagvlak bij leadership, en het weghalen van excuses om het niet te gebruiken.\n\nAanpak in 4 stappen: 1. Assessment — begrijpen wat niet werkt, atomic design als mental model. 2. Governance — meer stakeholders = meer afhankelijkheden, veel componenten konden worden samengevoegd. 3. Werken met AI — behandel AI als een peuter, voorbeeld doet volgen. 4. A to Y — out of the box denken, hergebruik wat al werkt.\n\nAI wel: debuggen, rubber ducking, controle op abstracte onderwerpen, herhalend werk. AI niet: als creativiteit vereist is, als je zelf niet begrijpt wat er gebeurt.",
+        thumb: "../images/more-item-8.png",
+        img: "../images/wn-talk-05.jpeg",
+        img2: null,
+        link: null
+    },
+    {
+        titel: "De Voorhoede — CSS, offline-first & toegankelijkheid",
+        spreker: "De Voorhoede",
+        beschrijving: "04 juni 2026\n\nStem altijd af op de technische kennis van je klant — en bouw voor de randgevallen.\n\nCSS & design tokens: CSS mix blend mode en anchor links toegepast in projecten. Design tokens maken styling deelbaar tussen verschillende instellingen. High contrast mode: een vinkje werkte niet — test ook in high contrast.\n\nOffline-first PWA voor liftinspectie: geen verbinding = lokaal opslaan in IndexedDB, later syncen. Voordelen: altijd toegang, snellere interface, besparing op data en batterij. Uitdagingen: conflictbeheer, slimme caching, duidelijke sync-feedback.\n\nArchitectuur: user device → local storage (IndexedDB) → sync layer → cloud server.",
+        thumb: "../images/more-item-9.png",
+        img: "../images/wn-talk-06.jpeg",
+        img2: null,
+        link: null
+    },
+];
+
+// Vul aan tot 40 met disabled items
+while (moreItems.length < 40) {
+    moreItems.push({ titel: null, thumb: "../images/more-item-disabled.png" });
+}
+
+        // ─── GRID OPBOUWEN ───
+        const grid = document.getElementById('more-grid');
+
+        moreItems.forEach(item => {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'more-item-container';
+
+            const div = document.createElement('div');
+            div.className = 'more-item';
+
+            if (item.titel) {
+                div.dataset.titel = item.titel;
+                if (item.beschrijving) div.dataset.beschrijving = item.beschrijving;
+                if (item.spreker) div.dataset.spreker = item.spreker;
+                if (item.img)  div.dataset.img  = item.img;
+                if (item.img2) div.dataset.img2 = item.img2;
+                if (item.link) div.dataset.link = item.link;
+            }
+
+            const img = document.createElement('img');
+            img.src = item.thumb;
+            img.alt = item.titel ?? '';
+
+            div.appendChild(img);
+            wrapper.appendChild(div);
+            grid.appendChild(wrapper);
+        });
+
+        // ─── POPOVER LOGICA ───
+        const popover = document.getElementById('popover');
+        const overlay = document.getElementById('popover-overlay');
+
+        function openPopover() {
+            overlay.classList.add('active');
+            requestAnimationFrame(() => popover.classList.add('active'));
+        }
+
+        function closePopover() {
+            popover.classList.remove('active');
+            overlay.classList.remove('active');
+        }
+
+        grid.addEventListener('click', e => {
+            const item = e.target.closest('.more-item');
+            if (!item || !item.dataset.titel) return;
+            // new Audio("../pop.mp3").play();
+
+            document.getElementById('popover-titel').textContent = item.dataset.titel;
+            document.getElementById('popover-beschrijving').innerHTML = (item.dataset.beschrijving ?? '').replace(/\n\n/g, '<br><br>');
+
+            const imgEl = document.getElementById('popover-img');
+            if (item.dataset.img) {
+                imgEl.src = item.dataset.img;
+                imgEl.style.display = 'block';
+            } else {
+                imgEl.style.display = 'none';
+            }
+
+            const imgEl2 = document.getElementById('popover-img-2');
+            if (item.dataset.img2) {
+                imgEl2.src = item.dataset.img2;
+                imgEl2.style.display = 'block';
+            } else {
+                imgEl2.style.display = 'none';
+            }
+
+            const linkEl = document.getElementById('popover-link');
+            if (item.dataset.link) {
+                linkEl.href = item.dataset.link;
+                linkEl.style.display = 'inline-block';
+            } else {
+                linkEl.style.display = 'none';
+            }
+
+            openPopover();
+        });
+
+        overlay.addEventListener('click', closePopover);
+        document.getElementById('popover-close').addEventListener('click', closePopover);
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') closePopover();
+        });
+    </script>
+
+</body>
+</html>

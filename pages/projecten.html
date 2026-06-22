@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link href="../styles/style.css" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32x32.png?v=4">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body class="index">
+
+    <header>
+        <div class="header-top">
+            <a href="../index.html">
+                <img class="logo" src="../images/logo.png" alt="logo">
+            </a>
+            <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+
+        <nav class="mobile-nav" aria-hidden="true">
+            <ul>
+                <li class="liAppear"><a href="../pages/index-wo-loader.html">Home</a></li>
+                <li class="liAppear"><a href="../pages/projecten.html">Works</a></li>
+                <li class="liAppear"><a href="../pages/more.html">More</a></li>
+                <li class="liAppear">
+                    <a href="mailto:kellyh.kha@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <label for="colorscheme-btn">
+                        <input type="checkbox" id="colorscheme-btn" name="colorscheme-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                        </svg>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="../pages/index-wo-loader.html"><img src="../images/nav-home.svg" alt="Home"></a></li>
+                <li><a href="../pages/projecten.html"><img src="../images/nav-works.svg" alt="Works"></a></li>
+                <li><a href="../pages/more.html"><img src="../images/nav-more.svg" alt="More"></a></li>
+                <li>
+                    <a href="mailto:kellyh.kha@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <img src="../images/nav-mail.png" alt="Mail">
+                    </a>
+                </li>
+                <li>
+                    <label for="colorscheme-btn">
+                        <input type="checkbox" id="colorscheme-btn" name="colorscheme-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                        </svg>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="index-main wood-bg buddy-prep-main">
+        <div class="project-main-container">
+            <div class="project-container">
+                <div class="project-item-image">
+                    <div class="project-item-image-title">
+                        <h1>Vakken</h1>
+                        <img src="../images/project-star.png" alt="">
+                    </div>
+                    <hr>
+                    <div class="project-item-image-title">
+                        <p>Februari – Juni 2026</p>
+                        <p>Meesterschap</p>
+                    </div>
+                    <div class="project-image-container">
+                        <img src="../images/project/project-01.png" alt="">
+                    </div>
+                </div>
+
+                <div class="project-item" id="vakken-container">
+                </div>
+                <!-- <div class="project-item">
+
+                    <section class="project-item-section">
+                        <img class="section-inline-img" src="../images/project/project-01.png" alt="Sprint 0">
+                        <h2 class="works-subheading">Sprint 0</h2>
+                        <p class="project-date">2 – 13 februari · 2 weken · onderdeel van meesterschap (10 ects)</p>
+                        <div class="context-info">
+                            <h3 class="works-subheading-2">Beschrijving</h3>
+                            <p>Placeholder</p>
+                            <h3 class="works-subheading-2">Wat ik heb geleerd</h3>
+                            <p>Placeholder</p>
+                        </div>
+                        <button class="button-v1 project-btn">
+                            <a href="#" target="_blank" rel="noopener noreferrer">bekijk project</a>
+                        </button>
+                    </section>
+
+                    <section class="project-item-section">
+                        <img class="section-inline-img" src="../images/project/project-02.png" alt="BT">
+                        <h2 class="works-subheading">BT</h2>
+                        <p class="project-date">16 – 20 februari · 1 week · 5 ects</p>
+                        <div class="context-info">
+                            <h3 class="works-subheading-2">Beschrijving</h3>
+                            <p>Placeholder</p>
+                            <h3 class="works-subheading-2">Wat ik heb geleerd</h3>
+                            <p>Placeholder</p>
+                        </div>
+                        <button class="button-v1 project-btn">
+                            <a href="#" target="_blank" rel="noopener noreferrer">bekijk project</a>
+                        </button>
+                    </section>
+
+                    <section class="project-item-section">
+                        <img class="section-inline-img" src="../images/project/project-03.png" alt="CSS">
+                        <h2 class="works-subheading">CSS</h2>
+                        <p class="project-date">16 – 20 februari · 1 week · 5 ects</p>
+                        <div class="context-info">
+                            <h3 class="works-subheading-2">Beschrijving</h3>
+                            <p>Placeholder</p>
+                            <h3 class="works-subheading-2">Wat ik heb geleerd</h3>
+                            <p>Placeholder</p>
+                        </div>
+                        <button class="button-v1 project-btn">
+                            <a href="#" target="_blank" rel="noopener noreferrer">bekijk project</a>
+                        </button>
+                    </section>
+
+                    <section class="project-item-section">
+                        <img class="section-inline-img" src="../images/project/project-04.png" alt="Hackathon">
+                        <h2 class="works-subheading">Hackathon</h2>
+                        <p class="project-date">23 – 26 maart · 1 week · onderdeel van meesterschap (10 ects)</p>
+                        <div class="context-info">
+                            <h3 class="works-subheading-2">Beschrijving</h3>
+                            <p>Placeholder</p>
+                            <h3 class="works-subheading-2">Wat ik heb geleerd</h3>
+                            <p>Placeholder</p>
+                        </div>
+                        <button class="button-v1 project-btn">
+                            <a href="#" target="_blank" rel="noopener noreferrer">bekijk project</a>
+                        </button>
+                    </section>
+
+                    <section class="project-item-section">
+                        <img class="section-inline-img" src="../images/project/project-05.png" alt="HCD">
+                        <h2 class="works-subheading">HCD</h2>
+                        <p class="project-date">30 maart – 8 mei · 5 weken · 5 ects</p>
+                        <div class="context-info">
+                            <h3 class="works-subheading-2">Beschrijving</h3>
+                            <p>Placeholder</p>
+                            <h3 class="works-subheading-2">Wat ik heb geleerd</h3>
+                            <p>Placeholder</p>
+                        </div>
+                        <button class="button-v1 project-btn">
+                            <a href="#" target="_blank" rel="noopener noreferrer">bekijk project</a>
+                        </button>
+                    </section>
+
+                    <section class="project-item-section">
+                        <img class="section-inline-img" src="../images/project/project-06.png" alt="API">
+                        <h2 class="works-subheading">API</h2>
+                        <p class="project-date">30 maart – 8 mei · 5 weken · 5 ects</p>
+                        <div class="context-info">
+                            <h3 class="works-subheading-2">Beschrijving</h3>
+                            <p>Placeholder</p>
+                            <h3 class="works-subheading-2">Wat ik heb geleerd</h3>
+                            <p>Placeholder</p>
+                        </div>
+                        <button class="button-v1 project-btn">
+                            <a href="#" target="_blank" rel="noopener noreferrer">bekijk project</a>
+                        </button>
+                    </section>
+
+                    <section class="project-item-section">
+                        <img class="section-inline-img" src="../images/project/project-07.png" alt="Meesterproef">
+                        <h2 class="works-subheading">Meesterproef</h2>
+                        <p class="project-date">18 mei – ca. 23 juni · 6 weken · onderdeel van meesterschap (10 ects)
+                        </p>
+                        <div class="context-info">
+                            <h3 class="works-subheading-2">Beschrijving</h3>
+                            <p>Placeholder</p>
+                            <h3 class="works-subheading-2">Wat ik heb geleerd</h3>
+                            <p>Placeholder</p>
+                        </div>
+                        <button class="button-v1 project-btn">
+                            <a href="#" target="_blank" rel="noopener noreferrer">bekijk project</a>
+                        </button>
+                    </section>
+
+                </div> -->
+            </div>
+        </div>
+
+        <button class="button-v2 back-btn">
+            <a href="works.html">back</a>
+        </button>
+    </main>
+
+    <script src="../scripts/script.js"></script>
+    <script src="../scripts/vakken.js"></script>
+    <script src="../scripts/project.js"></script>
+</body>
+
+</html>
